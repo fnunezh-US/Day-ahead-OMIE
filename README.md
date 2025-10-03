@@ -11,13 +11,13 @@ Andrés Dorado Galatoire, Fernando Núñez, Ángel Arcos-Vargas (2024). Journal 
 If you use this project in your work, please cite it as: 
 Fernando Núñez, Ángel Arcos-Vargas (2024). Database on hourly electricity supply and demand curves in the Spanish wholesale market: 2021-2022 (Version 1.0). https://github.com/fnunezh-US/Day-ahead-OMIE/tree/main
 
-The STATA files yr2021.dta and yr2022.dta contains information on each point of the energy supply and demand curves (hourly data, MWh). Both curves are constructed cumulatively using those prices at which bids to buy (demand) or sell (supply) energy are made. The notation used is as follows:
+The STATA files yr2021.dta (16,541,930 observations) and yr2022.dta (17,080,002 observations) contains information on each point of the energy supply and demand curves (hourly curves). Both curves are constructed cumulatively using those prices at which bids to buy (demand) or sell (supply) energy are made. The notation used is as follows:
 
 1. Date
 2. HourDay: Hour of the day
 3. EqPrice: Equilibrium price (MWh)
 4. EqEnerg: Equilibrium quantity (MWh)
-5. BidPrice: Bid price
+5. BidPrice: Bid price (purchase or sale)
 6. SupplyCurve: Hourly energy supply curve
 7. DemandCurve: Hourly energy demand curve
  
