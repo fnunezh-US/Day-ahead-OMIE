@@ -20,7 +20,9 @@ The STATA files yr2021.dta (16,541,930 observations) and yr2022.dta (17,080,002 
 5. BidPrice: Bid price (purchase or sale)
 6. SupplyCurve: Hourly energy supply curve
 7. DemandCurve: Hourly energy demand curve
- 
+
+Link to data: https://drive.google.com/file/d/1kGM0mDRWJyuBQfoIaQ6vCHSmoqZQJY8a/view?usp=drive_link
+
 This publication is part of the project **PID2020-116433RB-I00**, 
 funded by **Ministerio de Ciencia e Innovación, Government of Spain**.
 Título: Modelos, Herramientas y Escenarios hacia un Sistema Eléctrico Libre de Carbono.
