@@ -1,36 +1,31 @@
 
-# Time-Series-Data-of-electricty-prices, marginal generation technology and equivalent Co2 emissions. 
+# Hourly data of energy supply and demand curves. 
 
-This repository contains time series data on electricity prices and equivalent Co2 emmisions of 2019, used in the paper "Environmental arbitrage with battery storage: Reducing emissions from electricity generation"							
-Ángel Arcos-Vargas, David Canca, Fernando Núñez. Energy Conversion and Management X. Volume 27, July 2025, 101152. https://doi.org/10.1016/j.ecmx.2025.101152
+This repository contains hourly data on supply and demand curves in the Spanish day-ahead electricity market. The data were used in the paper "A sustainable electricity market design: Application to the Iberian market"
+Andrés Dorado Galatoire, Fernando Núñez, Ángel Arcos-Vargas (2024). Journal of Cleaner Production, 480, 144032. https://doi.org/10.1016/j.jclepro.2024.144032
 
 ## How to cite this project 
 
 If you use this project in your work, please cite it as:
 
-Ángel Arcos-Vargas, David Canca, Fernando Núñez. (2025). Electricity prices and Co2 equivalent emissions Dataset (Version 1.0). https://github.com/dcogithub/ECMX-D-25-00525/tree/main
+Fernando Núñez, Ángel Arcos-Vargas (2024). Hourly electricity supply and demand curves in the Spanish wholesale market: 2021-2022 (Version 1.0). ............la url
 
-The file DATA.ZIP contains an Excel Workbook with the hourly prices and equivalent Co2 emissions in Ton Co2/MWh corresponding to the year 2019. The file also details the marginal technology corresponding to each hour of the year, following
-the next notation:
+The file DATA.ZIP contains an Excel Workbook with each point of the energy supply and demand curves (hourly data). Both curves are constructed for those prices at which bids to buy (demand) or sell (supply) energy are made. The notation used is as follows:
 
-Combined cycle thermal generation (TCC); 			
-Conventional hydroelectric generation (HI)			
-Pumped storage hydropower (BG)			
-Coal thermal generation (TER)			
-Special regime: renewables, cogeneration, and waste (RE)			
-Imports from the Portuguese power system (MIP)			
-Imports from other European countries (II)			
+Date
+Hour of the day
+Energy Price (€/MWh)		
+Supply curve (MWh)
+Demand curve (MWh)
 
-
-This publication is part of the project **TED2021-131724B-I00**, funded
-by **MICIU/AEI/ 10.13039/501100011033** and by the European Union
-**NextGenerationEU/PRTR**.
-Título: Comunidades locales energéticas para un sistema descarbonizado.
-Responsable: Antonio Gómez Expósito / Ángel Arcos Vargas.
-Tipo de Proyecto/Ayuda: Proyectos de Transición Ecológica y Transición Digital.
-Referencia: TED2021-131724B-I00.
-Fecha de Inicio: 01-12-2022.
-Fecha de Finalización: 30-09-2025
+This publication is part of the project **PID2020-116433RB-I00**, 
+funded by **Ministerio de Ciencia e Innovación, Government of Spain**.
+Título: Modelos, Herramientas y Escenarios hacia un Sistema Eléctrico Libre de Carbono.
+Main researches: José Luis Martínez Ramos / Ángel Arcos Vargas.
+Type of Project/Aid: Plan Estatal 2017-2020 Retos - Proyectos I+D+i.
+Reference: PID2020-116433RB-I00.
+Start date: 01-09-2021.
+Ende date: 31-08-2024
 
 
 
